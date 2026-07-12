@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+transformers
+torch
+pymupdf
+pydantic
+python-dotenv
+ollama
+tiktoken
+numpy
+scikit-learn
